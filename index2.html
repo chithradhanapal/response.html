@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Recipe Card Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .recipe-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 300px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .recipe-card:hover {
+      transform: scale(1.03);
+    }
+
+    .recipe-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      margin-bottom: 10px;
+      color: #555;
+    }
+
+    .ingredients,
+    .instructions {
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Responsive Recipe Card Page</h1>
+  <div class="card-container">
+
+    <div class="recipe-card">
+      <img src="https://source.unsplash.com/300x200/?pasta" alt="Pasta">
+      <div class="card-content">
+        <h2>Delicious Pasta</h2>
+        <p>A creamy and cheesy pasta recipe perfect for dinner.</p>
+
+        <div class="ingredients">
+          <strong>Ingredients:</strong>
+          <ul>
+            <li>Pasta</li>
+            <li>Cream</li>
+            <li>Cheese</li>
+            <li>Garlic</li>
+          </ul>
+        </div>
+
+        <div class="instructions">
+          <strong>Preparation:</strong>
+          <p>Boil pasta, mix with cream and cheese, add garlic, cook 10 mins.</p>
+        </div>
+      </div>
